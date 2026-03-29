@@ -1,0 +1,66 @@
+{
+  "version": "3.3.5",
+  "contacts": {
+    "total": "2",
+    "start": 0,
+    "leads": {
+      "10": { "id": 10, "email": "ana@example.com" },
+      "11": { "id": 11, "email": "bruno@example.com" }
+    }
+  },
+  "segments": {
+    "total": 1,
+    "start": 0,
+    "lists": {
+      "5": { "id": 5, "name": "Newsletter" }
+    }
+  },
+  "campaigns": {
+    "total": 1,
+    "campaigns": {
+      "4": { "id": 4, "name": "Nurturing" }
+    }
+  },
+  "emails": {
+    "total": 1,
+    "emails": {
+      "2": { "id": 2, "name": "Welcome" }
+    }
+  },
+  "forms": {
+    "total": 1,
+    "forms": {
+      "8": { "id": 8, "name": "Lead Form" }
+    }
+  },
+  "companies": {
+    "total": 1,
+    "companies": {
+      "1": { "id": 1, "companyname": "Orange Attitude" }
+    }
+  },
+  "assets": {
+    "total": 1,
+    "assets": {
+      "7": { "id": 7, "title": "Brochure" }
+    }
+  },
+  "stages": {
+    "total": 1,
+    "stages": {
+      "3": { "id": 3, "name": "Qualified" }
+    }
+  },
+  "contactFields": {
+    "total": 1,
+    "fields": {
+      "city": { "alias": "city", "label": "City" }
+    }
+  },
+  "hooks": {
+    "total": 1,
+    "hook": {
+      "9": { "id": 9, "eventType": "lead_post_save_update" }
+    }
+  }
+}

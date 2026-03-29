@@ -1,0 +1,66 @@
+{
+  "version": "4.4.10",
+  "contacts": {
+    "total": 2,
+    "start": "0",
+    "contacts": {
+      "20": { "id": 20, "email": "carla@example.com" },
+      "21": { "id": 21, "email": "diego@example.com" }
+    }
+  },
+  "segments": {
+    "count": 1,
+    "offset": 0,
+    "segments": {
+      "15": { "id": 15, "name": "Customers" }
+    }
+  },
+  "campaigns": {
+    "count": 1,
+    "campaigns": {
+      "14": { "id": 14, "name": "Retention" }
+    }
+  },
+  "emails": {
+    "count": 1,
+    "emails": {
+      "12": { "id": 12, "name": "Upsell" }
+    }
+  },
+  "forms": {
+    "total": 1,
+    "forms": {
+      "18": { "id": 18, "name": "Survey" }
+    }
+  },
+  "companies": {
+    "total": 1,
+    "companies": {
+      "11": { "id": 11, "companyname": "Acme" }
+    }
+  },
+  "assets": {
+    "total": 1,
+    "assets": {
+      "17": { "id": 17, "title": "Case Study" }
+    }
+  },
+  "stages": {
+    "total": 1,
+    "stages": {
+      "13": { "id": 13, "name": "Won" }
+    }
+  },
+  "contactFields": {
+    "total": 1,
+    "fields": {
+      "country": { "alias": "country", "label": "Country" }
+    }
+  },
+  "hooks": {
+    "total": 1,
+    "hooks": {
+      "19": { "id": 19, "eventType": "email_on_send" }
+    }
+  }
+}
